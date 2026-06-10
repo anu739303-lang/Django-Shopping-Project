@@ -18,10 +18,10 @@ Flipkart is a small Django-based e-commerce demo contained in this repository. I
 
 ## Setup (Windows PowerShell)
 
-1. Activate the project's virtual environment (if present). Example (this repository contains a virtualenv named `anamika`):
+1. Activate the project's virtual environment (if present). Example (this repository contains a virtualenv named ``):
 
 ```powershell
-& .\\anamika\\Scripts\\Activate.ps1
+& .\\Scripts\\Activate.ps1
 ```
 
 2. Install dependencies (if you have a `requirements.txt`):
@@ -82,3 +82,6 @@ No license specified. Add a `LICENSE` file if you intend to open-source this pro
 ## Contact
 
 If you need help or want improvements to this README, ask in the repository or open an issue.
+
+## Author 
+Anamika
